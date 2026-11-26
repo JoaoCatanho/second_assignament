@@ -141,7 +141,7 @@ ARCH_NAMES = {'Referencia', 'Larga', 'Profunda'};
 DATASETS      = {Dc, Dm};                             % os 2 pacotes de dados
 DATASET_NAMES = {'Concrete', 'Melbourne'};
 
-% --- Numero de parametros (confirmar com a formula do enunciado: 101, 1001, 1091)
+% --- Numero de parametros (101, 1001, 1091)
 fprintf('\n=== REDE: NUMERO DE PARAMETROS ===\n');
 for a = 1:3
   fprintf('%s (%-10s): d=8 -> %4d | Concrete d=%d -> %4d | Melbourne d=%d -> %4d\n', ARCHS(a), ARCH_NAMES{a}, L.count_params(L.architecture_sizes(8, ARCHS(a))), Dc.d, L.count_params(L.architecture_sizes(Dc.d, ARCHS(a))), Dm.d, L.count_params(L.architecture_sizes(Dm.d, ARCHS(a))));
